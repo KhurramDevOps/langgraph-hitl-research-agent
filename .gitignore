@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Environment & secrets
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local SQLite databases & checkpoints
+data/*.sqlite
+data/*.db
+*.sqlite-shm
+*.sqlite-wal
+
+# OS files
+.DS_Store
