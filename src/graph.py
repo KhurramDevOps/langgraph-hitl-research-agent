@@ -25,8 +25,8 @@ SYSTEM_PROMPT = (
 
 
 def get_llm():
-    model_name = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
-    llm = ChatGoogleGenerativeAI(model=model_name, temperature=0)
+    model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    llm = ChatGoogleGenerativeAI(model=model_name, api_key=os.getenv("GOOGLE_API_KEY"))
     return llm.bind_tools(ALL_TOOLS)
 
 
